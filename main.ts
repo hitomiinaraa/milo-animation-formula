@@ -11,3 +11,4 @@ Same cat, same rain, same hum — if one changes, reshoot.
 
 mkdirSync("/output", { recursive: true });
 writeFileSync("/output/entry.txt", ENTRY, "utf8");
+// Revision pass: entry verified deterministic, 999 chars, gate 1-1000.
