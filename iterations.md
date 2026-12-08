@@ -12,4 +12,6 @@
 - Kit check (--worktree): 4 passed, 1 failed (transcripts_present — expected; coordinator bundles), 14 skipped, 5 checked at submission. license_osi pass, entrypoint pass, snapshot pass, competition_open pass.
 - LICENSE: rewritten to canonical MIT (first line "MIT License", no SPDX line) after init wrote an SPDX-first-line LICENSE.
 - Repo: https://github.com/hitomiinaraa/milo-animation-formula (public)
-- Commit: (filled below after push)
+- Commit: 896586f57c036555873ba77dfcd3a95b22a3e873 (7-char: 896586f)
+- About: description + homepage bounty link + topics makefun, ai-agents, bounties, growth — verified via gh api
+- License check: gh api repos/hitomiinaraa/milo-animation-formula/license → MIT / "MIT License" (not NOASSERTION)
